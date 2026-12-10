@@ -5,6 +5,7 @@ i am pema, a 22 years old computer science engineering student •ᴗ• <br>
 📝​ enrolled at [INSA Toulouse](https://www.insa-toulouse.fr/en) (National Institute of Applied Sciences) in the [GEI department](https://gei.insa-toulouse.fr/en/index.html) <br>
 ✈️ did my spring 2026 semester at [NYCU Hsinchu](https://www.nycu.edu.tw/nycu/en/index) <br>
 🎓 graduated in 2024 from the [IUT of Rangueil](https://iut.univ-tlse3.fr/bachelor-specialite-informatique) (University Technical Institute) with a DUT in CS <br>
+🗾 currently on a gap year in tokyo on a working holiday visa
 
 [📎](https://pemarsnv.github.io/portfolio/index.html) link to my portfolio! (wip)
 
