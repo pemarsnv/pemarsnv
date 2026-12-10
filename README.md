@@ -8,8 +8,8 @@ i am pema, a 22 years old computer science engineering student •ᴗ• <br>
 
 [📎](https://pemarsnv.github.io/portfolio/index.html) link to my portfolio! (wip)
 
-### current project(s)
-[vlr-round predictor](https://github.com/pemarsnv/vlr-round-predictor) : valorant esports python app, meant to practice my data analysis and my machine learning skills
+### current project(s):
+- [vlr-round predictor](https://github.com/pemarsnv/vlr-round-predictor) : valorant esports python app, meant to practice my data analysis and my machine learning skills
 
 <br>
 <div align="center"> <img src="https://github.com/pemarsnv/pemarsnv/blob/main/img.gif" alt="me core" height=150> </div>
