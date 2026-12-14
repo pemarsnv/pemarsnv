@@ -6,7 +6,7 @@ i am pema, a 22 years old computer science engineering student •ᴗ• <br>
 ✈️ did my spring 2026 semester at [NYCU Hsinchu](https://www.nycu.edu.tw/nycu/en/index) <br>
 🎓 graduated in 2024 from the [IUT of Rangueil](https://iut.univ-tlse3.fr/bachelor-specialite-informatique) (University Technical Institute) with a DUT in CS <br>
 🗾 currently on a gap year in Tokyo on a Working Holiday visa <br>
-🔍 looking for an internship for summer 2027 and spring semester 2028 
+🔍 looking for an internship for spring semester 2028 
 
 [📎](https://pemarsnv.github.io/portfolio/index.html) link to my portfolio! (wip)
 
