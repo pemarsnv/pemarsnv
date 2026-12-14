@@ -16,3 +16,5 @@ i am pema, a 22 years old computer science engineering student •ᴗ• <br>
 <br>
 <div align="center"> <img src="https://github.com/pemarsnv/pemarsnv/blob/main/img.gif" alt="me core" height=150> </div>
 <br>
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=pemarsnv&layout=compact&langs_count=4&theme=vue)](https://github-stats-extended.vercel.app/api/top-langs?username=anuraghazra&layout=compact&langs_count=4&theme=vue)
