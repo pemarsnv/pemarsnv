@@ -13,6 +13,12 @@ i am pema, a 22 years old computer science engineering student •ᴗ• <br>
 ### current project(s):
 - [vlr-round predictor](https://github.com/pemarsnv/vlr-round-predictor) : valorant esports python app, meant to practice my data analysis and my machine learning skills
 
+### statistics:
+
+| my leetcode profile 👩🏽‍💻 | my languages ✍🏽 |
+|:---:|:---:|
+| ![LeetCode Stats](https://leetcode-stats-six.vercel.app/pemarsnv) | ![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=pemarsnv&langs_count=4&theme=vue) |
+
 <br>
 <div align="center"> <img src="https://github.com/pemarsnv/pemarsnv/blob/main/img.gif" alt="me core" height=150> </div>
 <br>
